@@ -491,6 +491,8 @@ button.primary { border-radius: 4px; letter-spacing: 0.04em; }
 .about { border-top: 3px double var(--line); }
 </style>
 
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "調味料や米もチェックが必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いりません。チェックするのは野菜・肉・魚・卵・豆腐などの食材だけです。買い物リストにも調味料は入らないので、残りが少ない調味料は自分で足してください。"}}, {"@type": "Question", "name": "チェックしていない食材の料理が出るのはなぜ？", "acceptedAnswer": {"@type": "Answer", "text": "チェックした食材を多く使う料理を優先しますが、それだけで3品を作れるとは限らないためです。足りない食材は、曜日に保存すると買い物リストに出ます。"}}, {"@type": "Question", "name": "4人分を作るときは？", "acceptedAnswer": {"@type": "Answer", "text": "作り方の材料は2人分です。4人なら倍にしてください。煮物や汁物の水と調味料は、少し控えめに入れて味を見ながら足すと失敗しにくくなります。"}}, {"@type": "Question", "name": "保存した献立は家族のスマホでも見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "見られません。献立と買い物リストは、使っている端末のブラウザの中だけに保存されます。"}}]}</script>
+<style>.tsukaikata ol,.tsukaikata ul{margin:4px 0 14px;padding-left:1.5em}.tsukaikata li{margin:5px 0;line-height:1.75}.tsukaikata dt{font-weight:700;margin-top:12px}.tsukaikata dd{margin:2px 0 0;line-height:1.75}</style>
 </head>
 <body>
 <div class="wrap">
@@ -611,6 +613,35 @@ button.primary { border-radius: 4px; letter-spacing: 0.04em; }
         <span class="fb-msg" id="fbMsg" role="status"></span>
       </div>
     </form>
+  </section>
+
+  <section class="about tsukaikata">
+    <h2>きょうの献立の使い方</h2>
+    <ol>
+      <li>冷蔵庫にある食材にチェックを入れます。急ぐ日は調理時間を、気分が決まっている日はジャンルを選びます。</li>
+      <li>チェックした食材をなるべく多く使う、主菜・副菜・汁物の組み合わせが出ます。</li>
+      <li>1品だけ変えたいときは、その料理の「入れ替え」を押します。ほかの2品はそのまま残ります。</li>
+      <li>料理を押すと、2人分の材料と作り方が開きます。</li>
+      <li>決まった献立は曜日に保存できます。1週間分がたまると、足りない食材が買い物リストにまとまります。</li>
+    </ol>
+    <h2>こんなときに便利</h2>
+    <ul>
+      <li><b>半端な野菜が残っているとき</b>：使い切りたい食材だけにチェックを入れると、その食材を使う料理から選ばれます。</li>
+      <li><b>買い物を週1回にまとめたいとき</b>：「空いている日をおまかせで埋める」で1週間の献立を作り、買い物リストを見ながら買えます。同じ食材は1行にまとまり、家にあるものには印が付きます。</li>
+      <li><b>帰りが遅い日</b>：調理時間を10分や15分にすると、短い時間で作れる料理だけが出ます。</li>
+      <li><b>いつも同じ料理になるとき</b>：何もチェックせずに押すと、166品の中からおまかせで選びます。ジャンルを韓国やベトナムにすると、ふだん作らない料理に出会えます。</li>
+    </ul>
+    <h2>よくある質問</h2>
+    <dl class="faq">
+      <dt>調味料や米もチェックが必要ですか？</dt>
+      <dd>いりません。チェックするのは野菜・肉・魚・卵・豆腐などの食材だけです。買い物リストにも調味料は入らないので、残りが少ない調味料は自分で足してください。</dd>
+      <dt>チェックしていない食材の料理が出るのはなぜ？</dt>
+      <dd>チェックした食材を多く使う料理を優先しますが、それだけで3品を作れるとは限らないためです。足りない食材は、曜日に保存すると買い物リストに出ます。</dd>
+      <dt>4人分を作るときは？</dt>
+      <dd>作り方の材料は2人分です。4人なら倍にしてください。煮物や汁物の水と調味料は、少し控えめに入れて味を見ながら足すと失敗しにくくなります。</dd>
+      <dt>保存した献立は家族のスマホでも見られますか？</dt>
+      <dd>見られません。献立と買い物リストは、使っている端末のブラウザの中だけに保存されます。</dd>
+    </dl>
   </section>
 
   <footer class="about">
